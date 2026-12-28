@@ -1,0 +1,6 @@
+#include "assets.h"
+IDI_APP   ICON "assets\\app.ico"
+RES_LOGO  10   "assets\\logo.png"
+#ifdef MENU
+RES_ICONS 10   "assets\\icons.ttf"
+#endif

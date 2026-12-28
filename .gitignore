@@ -1,0 +1,17 @@
+# Local source archives of the original mods: reference only, never committed
+/assets/
+# Private notes
+/idea/
+
+# Build output
+out/
+tmp_shots/
+*.exe
+*.obj
+*.res
+*.pdb
+*.pso
+*.vso
+
+.vs/
+.claude/

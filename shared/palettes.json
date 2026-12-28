@@ -1,0 +1,17 @@
+[
+  {"index": 0, "id": "sunset", "label_ru": "Закат", "from": "#FFB03A", "to": "#FF387C"},
+  {"index": 1, "id": "agave", "label_ru": "Агава", "from": "#CEFF54", "to": "#12C492"},
+  {"index": 2, "id": "ice", "label_ru": "Лёд", "from": "#ECF6FF", "to": "#68A0FF"},
+  {"index": 3, "id": "rainbow", "label_ru": "Радуга", "procedural": "hue cycle"},
+  {"index": 4, "id": "sakura", "label_ru": "Сакура", "from": "#FFD6E8", "to": "#FF68AC"},
+  {"index": 5, "id": "ocean", "label_ru": "Океан", "from": "#60F0FF", "to": "#1868FF"},
+  {"index": 6, "id": "fire", "label_ru": "Огонь", "from": "#FFE246", "to": "#FF3014"},
+  {"index": 7, "id": "emerald", "label_ru": "Изумруд", "from": "#96FFB0", "to": "#00B05C"},
+  {"index": 8, "id": "amethyst", "label_ru": "Аметист", "from": "#E2AAFF", "to": "#7A42FF"},
+  {"index": 9, "id": "gold", "label_ru": "Золото", "from": "#FFEEA0", "to": "#E2981E"},
+  {"index": 10, "id": "neon", "label_ru": "Неон", "from": "#28F6FF", "to": "#FF28D6"},
+  {"index": 11, "id": "mint", "label_ru": "Мята", "from": "#E0FFF0", "to": "#60E2C4"},
+  {"index": 12, "id": "blood", "label_ru": "Кровь", "from": "#FF685C", "to": "#B00A22"},
+  {"index": 13, "id": "silver", "label_ru": "Серебро", "from": "#FFFFFF", "to": "#96A0B2"},
+  {"index": 14, "id": "space", "label_ru": "Космос", "from": "#7E84FF", "to": "#E84EC8"}
+]
