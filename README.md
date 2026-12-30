@@ -16,6 +16,7 @@
   <img src="https://img.shields.io/badge/License-All_Rights_Reserved-1E1F26?style=for-the-badge" alt="License" />
   <img src="https://img.shields.io/badge/Platform-Windows_10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
   <img src="https://img.shields.io/badge/Deps-Zero_Third--Party-2EA44F?style=for-the-badge" alt="Zero Dependencies" />
+  <a href="https://discord.gg/PhByFpv6pc"><img src="https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 </p>
 
 **[Scaffold](#scaffold)** • **[Showcase](#showcase)** • **[Features](#features)** • **[Build & Preview](#build)** • **[Structure](#architecture)** • **[Docs](#community)**
@@ -133,6 +134,7 @@ To make the skill globally available across your workspace, copy `skills/visual-
 
 <div align="center">
 
+[![Discord](https://img.shields.io/badge/Discord-Multi_Visual-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PhByFpv6pc)
 [![Design System](https://img.shields.io/badge/Docs-Design_System-FF387C?style=for-the-badge&logo=readthedocs&logoColor=white)](docs/DESIGN_SYSTEM.md)
 [![Integration Guide](https://img.shields.io/badge/Docs-Integration-FFB03A?style=for-the-badge&logo=readthedocs&logoColor=111216)](docs/INTEGRATION.md)
 [![Effect Catalogue](https://img.shields.io/badge/Docs-Effects-3B82F6?style=for-the-badge&logo=readthedocs&logoColor=white)](docs/EFFECTS.md)

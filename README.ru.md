@@ -16,6 +16,7 @@
   <img src="https://img.shields.io/badge/%D0%9B%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F-All_Rights_Reserved-1E1F26?style=for-the-badge" alt="Лицензия" />
   <img src="https://img.shields.io/badge/%D0%9F%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0-Windows_10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
   <img src="https://img.shields.io/badge/%D0%97%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-Zero_Third--Party-2EA44F?style=for-the-badge" alt="Без зависимостей" />
+  <a href="https://discord.gg/PhByFpv6pc"><img src="https://img.shields.io/badge/Discord-%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 </p>
 
 **[Генератор](#scaffold)** • **[Скриншоты](#showcase)** • **[Возможности](#features)** • **[Сборка и превью](#build)** • **[Структура](#architecture)** • **[Документация](#community)**
@@ -133,6 +134,7 @@ powershell -ExecutionPolicy Bypass -File modules\csharp\build.ps1
 
 <div align="center">
 
+[![Discord](https://img.shields.io/badge/Discord-Multi_Visual-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PhByFpv6pc)
 [![Дизайн-система](https://img.shields.io/badge/Docs-Design_System-FF387C?style=for-the-badge&logo=readthedocs&logoColor=white)](docs/DESIGN_SYSTEM.md)
 [![Интеграция](https://img.shields.io/badge/Docs-Integration-FFB03A?style=for-the-badge&logo=readthedocs&logoColor=111216)](docs/INTEGRATION.md)
 [![Каталог эффектов](https://img.shields.io/badge/Docs-Effects-3B82F6?style=for-the-badge&logo=readthedocs&logoColor=white)](docs/EFFECTS.md)
