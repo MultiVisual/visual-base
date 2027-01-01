@@ -146,5 +146,5 @@ powershell -ExecutionPolicy Bypass -File modules\csharp\build.ps1
 ---
 
 <div align="center">
-  <sub>Рядки UI у шаблонах — російською, код і документація — англійською. Сторонні шрифти зазначені у <a href="THIRD_PARTY_NOTICES.md">THIRD_PARTY_NOTICES.md</a>. Приватний репозиторій — усі права захищено.</sub>
+  <sub>Рядки UI у шаблонах — російською, код і документація — англійською. Сторонні шрифти зазначені у <a href="THIRD_PARTY_NOTICES.md">THIRD_PARTY_NOTICES.md</a>. Усі права захищено.</sub>
 </div>

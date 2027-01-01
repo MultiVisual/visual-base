@@ -146,5 +146,5 @@ To make the skill globally available across your workspace, copy `skills/visual-
 ---
 
 <div align="center">
-  <sub>Template UI strings are in Russian; code and documentation are in English. Third-party fonts are credited in <a href="THIRD_PARTY_NOTICES.md">THIRD_PARTY_NOTICES.md</a>. Private repository — all rights reserved.</sub>
+  <sub>Template UI strings are in Russian; code and documentation are in English. Third-party fonts are credited in <a href="THIRD_PARTY_NOTICES.md">THIRD_PARTY_NOTICES.md</a>. All rights reserved.</sub>
 </div>
